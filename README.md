@@ -68,14 +68,14 @@ airflow-project/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/Data-Epic/bikesharing_etl_adedoyin.git
-cd bikesharing_etl_adedoyin
+git clone https://github.com/Iyanuvicky22/bikesharing_etl_docker_container
+cd bikesharing_etl_docker_container
 ```
 
 ### 2. Build and Launch Containers
 
 ```bash
-docker build -t dev_apache_airflow:2.8.4 .
+docker build -t dev.
 docker-compose up --build -d
 ```
 
