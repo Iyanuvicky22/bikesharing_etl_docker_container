@@ -1,0 +1,265 @@
+{"timestamp":"2025-08-15T22:17:49.673002","level":"info","event":"DAG bundles loaded: dags-folder","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager"}
+{"timestamp":"2025-08-15T22:17:49.751629","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/bikeshare_etl_iyanuoluwa.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-08-15T22:18:11.894759Z","level":"error","event":"--- Logging error ---","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:11.940729Z","level":"error","event":"Traceback (most recent call last):","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:11.943115Z","level":"error","event":"  File \"/opt/airflow/dags/bikeshare_etl_iyanuoluwa.py\", line 66, in transform_df","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:11.944561Z","level":"error","event":"    df = pd.read_csv(RAW_DATAPATH)","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:11.946105Z","level":"error","event":"         ^^^^^^^^^^^^^^^^^^^^^^^^^","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:11.948402Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/pandas/io/parsers/readers.py\", line 948, in read_csv","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:11.949969Z","level":"error","event":"    return _read(filepath_or_buffer, kwds)","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:11.952172Z","level":"error","event":"           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:11.953076Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/pandas/io/parsers/readers.py\", line 611, in _read","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:11.959637Z","level":"error","event":"    parser = TextFileReader(filepath_or_buffer, **kwds)","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:11.964682Z","level":"error","event":"             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:11.966350Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/pandas/io/parsers/readers.py\", line 1448, in __init__","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:11.967453Z","level":"error","event":"    self._engine = self._make_engine(f, self.engine)","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:11.968629Z","level":"error","event":"                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:11.970284Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/pandas/io/parsers/readers.py\", line 1705, in _make_engine","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:11.972526Z","level":"error","event":"    self.handles = get_handle(","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:11.973369Z","level":"error","event":"                   ^^^^^^^^^^^","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:11.975476Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/pandas/io/common.py\", line 863, in get_handle","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:11.982346Z","level":"error","event":"    handle = open(","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:11.985364Z","level":"error","event":"             ^^^^^","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:11.988316Z","level":"error","event":"FileNotFoundError: [Errno 2] No such file or directory: 'data\\\\raw\\\\202212-capitalbikeshare-tripdata.csv'","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:11.993042Z","level":"error","event":"","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:11.994725Z","level":"error","event":"During handling of the above exception, another exception occurred:","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:11.998500Z","level":"error","event":"","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:11.999882Z","level":"error","event":"Traceback (most recent call last):","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.000960Z","level":"error","event":"  File \"/usr/local/lib/python3.12/logging/__init__.py\", line 1160, in emit","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.002401Z","level":"error","event":"    msg = self.format(record)","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.008647Z","level":"error","event":"          ^^^^^^^^^^^^^^^^^^^","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.010690Z","level":"error","event":"  File \"/usr/local/lib/python3.12/logging/__init__.py\", line 999, in format","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.014206Z","level":"error","event":"    return fmt.format(record)","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.016620Z","level":"error","event":"           ^^^^^^^^^^^^^^^^^^","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.018502Z","level":"error","event":"  File \"/usr/local/lib/python3.12/logging/__init__.py\", line 703, in format","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.019751Z","level":"error","event":"    record.message = record.getMessage()","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.021358Z","level":"error","event":"                     ^^^^^^^^^^^^^^^^^^^","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.022964Z","level":"error","event":"  File \"/usr/local/lib/python3.12/logging/__init__.py\", line 392, in getMessage","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.026893Z","level":"error","event":"    msg = msg % self.args","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.031082Z","level":"error","event":"          ~~~~^~~~~~~~~~~","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.032350Z","level":"error","event":"TypeError: not all arguments converted during string formatting","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.033097Z","level":"error","event":"Call stack:","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.034449Z","level":"error","event":"  File \"/home/airflow/.local/bin/airflow\", line 8, in <module>","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.036285Z","level":"error","event":"    sys.exit(main())","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.038243Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/airflow/__main__.py\", line 55, in main","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.047394Z","level":"error","event":"    args.func(args)","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.048242Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/airflow/cli/cli_config.py\", line 48, in command","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.048930Z","level":"error","event":"    return func(*args, **kwargs)","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.049830Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/airflow/utils/cli.py\", line 111, in wrapper","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.050707Z","level":"error","event":"    return f(*args, **kwargs)","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.051720Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/airflow/utils/providers_configuration_loader.py\", line 55, in wrapped_function","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.052843Z","level":"error","event":"    return func(*args, **kwargs)","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.053949Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/airflow/cli/commands/scheduler_command.py\", line 52, in scheduler","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.055235Z","level":"error","event":"    run_command_with_daemon_option(","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.056961Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/airflow/cli/commands/daemon_utils.py\", line 86, in run_command_with_daemon_option","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.061203Z","level":"error","event":"    callback()","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.065772Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/airflow/cli/commands/scheduler_command.py\", line 55, in <lambda>","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.067351Z","level":"error","event":"    callback=lambda: _run_scheduler_job(args),","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.070629Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/airflow/cli/commands/scheduler_command.py\", line 43, in _run_scheduler_job","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.074633Z","level":"error","event":"    run_job(job=job_runner.job, execute_callable=job_runner._execute)","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.076173Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/airflow/utils/session.py\", line 101, in wrapper","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.078777Z","level":"error","event":"    return func(*args, session=session, **kwargs)","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.080437Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/airflow/jobs/job.py\", line 347, in run_job","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.082464Z","level":"error","event":"    return execute_job(job, execute_callable=execute_callable)","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.083548Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/airflow/jobs/job.py\", line 376, in execute_job","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.085414Z","level":"error","event":"    ret = execute_callable()","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.089524Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/airflow/jobs/scheduler_job_runner.py\", line 1015, in _execute","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.091825Z","level":"error","event":"    self._run_scheduler_loop()","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.094741Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/airflow/jobs/scheduler_job_runner.py\", line 1296, in _run_scheduler_loop","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.096166Z","level":"error","event":"    num_queued_tis = self._do_scheduling(session)","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.097072Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/airflow/jobs/scheduler_job_runner.py\", line 1428, in _do_scheduling","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.098153Z","level":"error","event":"    num_queued_tis = self._critical_section_enqueue_task_instances(session=session)","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.100334Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/airflow/jobs/scheduler_job_runner.py\", line 773, in _critical_section_enqueue_task_instances","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.108044Z","level":"error","event":"    self._enqueue_task_instances_with_queued_state(queued_tis_per_executor, executor, session=session)","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.110307Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/airflow/jobs/scheduler_job_runner.py\", line 705, in _enqueue_task_instances_with_queued_state","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.112282Z","level":"error","event":"    executor.queue_workload(workload, session=session)","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.113189Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/airflow/utils/session.py\", line 99, in wrapper","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.114286Z","level":"error","event":"    return func(*args, **kwargs)","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.115261Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/airflow/executors/local_executor.py\", line 248, in queue_workload","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.117081Z","level":"error","event":"    self._check_workers()","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.117958Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/airflow/executors/local_executor.py\", line 186, in _check_workers","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.118796Z","level":"error","event":"    self._spawn_worker()","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.121874Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/airflow/executors/local_executor.py\", line 198, in _spawn_worker","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.122989Z","level":"error","event":"    p.start()","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.124126Z","level":"error","event":"  File \"/usr/local/lib/python3.12/multiprocessing/process.py\", line 121, in start","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.126389Z","level":"error","event":"    self._popen = self._Popen(self)","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.127628Z","level":"error","event":"  File \"/usr/local/lib/python3.12/multiprocessing/context.py\", line 224, in _Popen","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.128700Z","level":"error","event":"    return _default_context.get_context().Process._Popen(process_obj)","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.129894Z","level":"error","event":"  File \"/usr/local/lib/python3.12/multiprocessing/context.py\", line 282, in _Popen","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.131381Z","level":"error","event":"    return Popen(process_obj)","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.133079Z","level":"error","event":"  File \"/usr/local/lib/python3.12/multiprocessing/popen_fork.py\", line 19, in __init__","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.134711Z","level":"error","event":"    self._launch(process_obj)","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.135579Z","level":"error","event":"  File \"/usr/local/lib/python3.12/multiprocessing/popen_fork.py\", line 71, in _launch","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.142672Z","level":"error","event":"    code = process_obj._bootstrap(parent_sentinel=child_r)","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.144304Z","level":"error","event":"  File \"/usr/local/lib/python3.12/multiprocessing/process.py\", line 314, in _bootstrap","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:11.980086","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.decorators.python._PythonDecoratedOperator"}
+{"timestamp":"2025-08-15T22:18:12.459868Z","level":"error","event":"    self.run()","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.460958Z","level":"error","event":"  File \"/usr/local/lib/python3.12/multiprocessing/process.py\", line 108, in run","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.463813Z","level":"error","event":"    self._target(*self._args, **self._kwargs)","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.466081Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/airflow/executors/local_executor.py\", line 92, in _run_worker","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.467436Z","level":"error","event":"    _execute_work(log, workload)","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.470387Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/airflow/executors/local_executor.py\", line 113, in _execute_work","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.475282Z","level":"error","event":"    supervise(","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.477906Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/airflow/sdk/execution_time/supervisor.py\", line 1313, in supervise","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.480321Z","level":"error","event":"    process = ActivitySubprocess.start(","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.485315Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/airflow/sdk/execution_time/supervisor.py\", line 783, in start","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.486238Z","level":"error","event":"    proc: Self = super().start(id=what.id, client=client, target=target, logger=logger, **kwargs)","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.487131Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/airflow/sdk/execution_time/supervisor.py\", line 461, in start","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.488341Z","level":"error","event":"    _fork_main(child_stdin, child_stdout, child_stderr, child_logs.fileno(), target)","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.489269Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/airflow/sdk/execution_time/supervisor.py\", line 368, in _fork_main","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.490181Z","level":"error","event":"    target()","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.492552Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/airflow/sdk/execution_time/supervisor.py\", line 193, in _subprocess_main","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.493606Z","level":"error","event":"    main()","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.494759Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/airflow/sdk/execution_time/task_runner.py\", line 1215, in main","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.496220Z","level":"error","event":"    state, msg, error = run(ti, context, log)","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.496975Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/airflow/sdk/execution_time/task_runner.py\", line 825, in run","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.498022Z","level":"error","event":"    result = _execute_task(context, ti, log)","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.499918Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/airflow/sdk/execution_time/task_runner.py\", line 1088, in _execute_task","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.500849Z","level":"error","event":"    result = ctx.run(execute, context=context)","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.501849Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/airflow/sdk/bases/operator.py\", line 408, in wrapper","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.502722Z","level":"error","event":"    return func(self, *args, **kwargs)","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.503620Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/airflow/sdk/bases/decorator.py\", line 251, in execute","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.506916Z","level":"error","event":"    return_value = super().execute(context)","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.510820Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/airflow/sdk/bases/operator.py\", line 408, in wrapper","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.517508Z","level":"error","event":"    return func(self, *args, **kwargs)","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.523462Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/airflow/providers/standard/operators/python.py\", line 212, in execute","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.527111Z","level":"error","event":"    return_value = self.execute_callable()","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.533138Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/airflow/providers/standard/operators/python.py\", line 235, in execute_callable","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.536418Z","level":"error","event":"    return runner.run(*self.op_args, **self.op_kwargs)","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.540244Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/airflow/sdk/execution_time/callback_runner.py\", line 81, in run","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.543979Z","level":"error","event":"    return func(*args, **kwargs)","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.545249Z","level":"error","event":"  File \"/opt/airflow/dags/bikeshare_etl_iyanuoluwa.py\", line 77, in transform_df","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.546187Z","level":"error","event":"    debugger_logger.error(\"Error in data transformation\", e)","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.548541Z","level":"error","event":"Message: 'Error in data transformation'","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.550929Z","level":"error","event":"Arguments: (FileNotFoundError(2, 'No such file or directory'),)","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.556473Z","level":"error","event":"--- Logging error ---","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.574504Z","level":"error","event":"Traceback (most recent call last):","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.576087Z","level":"error","event":"  File \"/opt/airflow/dags/bikeshare_etl_iyanuoluwa.py\", line 66, in transform_df","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.577737Z","level":"error","event":"    df = pd.read_csv(RAW_DATAPATH)","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.581375Z","level":"error","event":"         ^^^^^^^^^^^^^^^^^^^^^^^^^","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.584727Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/pandas/io/parsers/readers.py\", line 948, in read_csv","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.589630Z","level":"error","event":"    return _read(filepath_or_buffer, kwds)","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.592946Z","level":"error","event":"           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.594340Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/pandas/io/parsers/readers.py\", line 611, in _read","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.595315Z","level":"error","event":"    parser = TextFileReader(filepath_or_buffer, **kwds)","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.596504Z","level":"error","event":"             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.597625Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/pandas/io/parsers/readers.py\", line 1448, in __init__","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.598497Z","level":"error","event":"    self._engine = self._make_engine(f, self.engine)","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.599409Z","level":"error","event":"                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.602789Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/pandas/io/parsers/readers.py\", line 1705, in _make_engine","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.604773Z","level":"error","event":"    self.handles = get_handle(","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.606565Z","level":"error","event":"                   ^^^^^^^^^^^","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.608004Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/pandas/io/common.py\", line 863, in get_handle","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.614025Z","level":"error","event":"    handle = open(","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.623588Z","level":"error","event":"             ^^^^^","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.626633Z","level":"error","event":"FileNotFoundError: [Errno 2] No such file or directory: 'data\\\\raw\\\\202212-capitalbikeshare-tripdata.csv'","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.628736Z","level":"error","event":"","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.642723Z","level":"error","event":"During handling of the above exception, another exception occurred:","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.645630Z","level":"error","event":"","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.647334Z","level":"error","event":"Traceback (most recent call last):","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.650430Z","level":"error","event":"  File \"/usr/local/lib/python3.12/logging/__init__.py\", line 1160, in emit","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.654671Z","level":"error","event":"    msg = self.format(record)","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.656092Z","level":"error","event":"          ^^^^^^^^^^^^^^^^^^^","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.656884Z","level":"error","event":"  File \"/usr/local/lib/python3.12/logging/__init__.py\", line 999, in format","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.657680Z","level":"error","event":"    return fmt.format(record)","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.658532Z","level":"error","event":"           ^^^^^^^^^^^^^^^^^^","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.659224Z","level":"error","event":"  File \"/usr/local/lib/python3.12/logging/__init__.py\", line 703, in format","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.660154Z","level":"error","event":"    record.message = record.getMessage()","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.661153Z","level":"error","event":"                     ^^^^^^^^^^^^^^^^^^^","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.662360Z","level":"error","event":"  File \"/usr/local/lib/python3.12/logging/__init__.py\", line 392, in getMessage","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.663452Z","level":"error","event":"    msg = msg % self.args","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.665741Z","level":"error","event":"          ~~~~^~~~~~~~~~~","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.667175Z","level":"error","event":"TypeError: not all arguments converted during string formatting","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.669623Z","level":"error","event":"Call stack:","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.671913Z","level":"error","event":"  File \"/home/airflow/.local/bin/airflow\", line 8, in <module>","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.674274Z","level":"error","event":"    sys.exit(main())","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.675358Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/airflow/__main__.py\", line 55, in main","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.677786Z","level":"error","event":"    args.func(args)","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.682305Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/airflow/cli/cli_config.py\", line 48, in command","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.685407Z","level":"error","event":"    return func(*args, **kwargs)","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.686709Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/airflow/utils/cli.py\", line 111, in wrapper","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.687727Z","level":"error","event":"    return f(*args, **kwargs)","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.688986Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/airflow/utils/providers_configuration_loader.py\", line 55, in wrapped_function","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.691788Z","level":"error","event":"    return func(*args, **kwargs)","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.693951Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/airflow/cli/commands/scheduler_command.py\", line 52, in scheduler","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.695004Z","level":"error","event":"    run_command_with_daemon_option(","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.699843Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/airflow/cli/commands/daemon_utils.py\", line 86, in run_command_with_daemon_option","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.703116Z","level":"error","event":"    callback()","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.705895Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/airflow/cli/commands/scheduler_command.py\", line 55, in <lambda>","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.707287Z","level":"error","event":"    callback=lambda: _run_scheduler_job(args),","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.708259Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/airflow/cli/commands/scheduler_command.py\", line 43, in _run_scheduler_job","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.710587Z","level":"error","event":"    run_job(job=job_runner.job, execute_callable=job_runner._execute)","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.714540Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/airflow/utils/session.py\", line 101, in wrapper","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.718578Z","level":"error","event":"    return func(*args, session=session, **kwargs)","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.719576Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/airflow/jobs/job.py\", line 347, in run_job","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.721669Z","level":"error","event":"    return execute_job(job, execute_callable=execute_callable)","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.723862Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/airflow/jobs/job.py\", line 376, in execute_job","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.725902Z","level":"error","event":"    ret = execute_callable()","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.727164Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/airflow/jobs/scheduler_job_runner.py\", line 1015, in _execute","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.732320Z","level":"error","event":"    self._run_scheduler_loop()","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.738746Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/airflow/jobs/scheduler_job_runner.py\", line 1296, in _run_scheduler_loop","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.741193Z","level":"error","event":"    num_queued_tis = self._do_scheduling(session)","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.742586Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/airflow/jobs/scheduler_job_runner.py\", line 1428, in _do_scheduling","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.743665Z","level":"error","event":"    num_queued_tis = self._critical_section_enqueue_task_instances(session=session)","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.745797Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/airflow/jobs/scheduler_job_runner.py\", line 773, in _critical_section_enqueue_task_instances","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.746950Z","level":"error","event":"    self._enqueue_task_instances_with_queued_state(queued_tis_per_executor, executor, session=session)","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.754793Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/airflow/jobs/scheduler_job_runner.py\", line 705, in _enqueue_task_instances_with_queued_state","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.758751Z","level":"error","event":"    executor.queue_workload(workload, session=session)","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.766096Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/airflow/utils/session.py\", line 99, in wrapper","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.774380Z","level":"error","event":"    return func(*args, **kwargs)","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.782273Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/airflow/executors/local_executor.py\", line 248, in queue_workload","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.792660Z","level":"error","event":"    self._check_workers()","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.796663Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/airflow/executors/local_executor.py\", line 186, in _check_workers","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.798610Z","level":"error","event":"    self._spawn_worker()","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.807748Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/airflow/executors/local_executor.py\", line 198, in _spawn_worker","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.814183Z","level":"error","event":"    p.start()","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.867239Z","level":"error","event":"  File \"/usr/local/lib/python3.12/multiprocessing/process.py\", line 121, in start","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.886237Z","level":"error","event":"    self._popen = self._Popen(self)","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:12.894166Z","level":"error","event":"  File \"/usr/local/lib/python3.12/multiprocessing/context.py\", line 224, in _Popen","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:13.278448Z","level":"error","event":"    return _default_context.get_context().Process._Popen(process_obj)","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:13.299640Z","level":"error","event":"  File \"/usr/local/lib/python3.12/multiprocessing/context.py\", line 282, in _Popen","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:13.305922Z","level":"error","event":"    return Popen(process_obj)","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:13.310257Z","level":"error","event":"  File \"/usr/local/lib/python3.12/multiprocessing/popen_fork.py\", line 19, in __init__","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:13.316384Z","level":"error","event":"    self._launch(process_obj)","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:13.324431Z","level":"error","event":"  File \"/usr/local/lib/python3.12/multiprocessing/popen_fork.py\", line 71, in _launch","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:13.331716Z","level":"error","event":"    code = process_obj._bootstrap(parent_sentinel=child_r)","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:13.334707Z","level":"error","event":"  File \"/usr/local/lib/python3.12/multiprocessing/process.py\", line 314, in _bootstrap","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:13.345888Z","level":"error","event":"    self.run()","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:13.354083Z","level":"error","event":"  File \"/usr/local/lib/python3.12/multiprocessing/process.py\", line 108, in run","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:13.355141Z","level":"error","event":"    self._target(*self._args, **self._kwargs)","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:13.356069Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/airflow/executors/local_executor.py\", line 92, in _run_worker","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:13.356856Z","level":"error","event":"    _execute_work(log, workload)","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:13.357751Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/airflow/executors/local_executor.py\", line 113, in _execute_work","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:13.359569Z","level":"error","event":"    supervise(","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:13.388721Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/airflow/sdk/execution_time/supervisor.py\", line 1313, in supervise","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:13.389865Z","level":"error","event":"    process = ActivitySubprocess.start(","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:13.397847Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/airflow/sdk/execution_time/supervisor.py\", line 783, in start","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:13.408741Z","level":"error","event":"    proc: Self = super().start(id=what.id, client=client, target=target, logger=logger, **kwargs)","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:13.415092Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/airflow/sdk/execution_time/supervisor.py\", line 461, in start","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:13.422352Z","level":"error","event":"    _fork_main(child_stdin, child_stdout, child_stderr, child_logs.fileno(), target)","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:13.426108Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/airflow/sdk/execution_time/supervisor.py\", line 368, in _fork_main","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:13.430632Z","level":"error","event":"    target()","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:13.434833Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/airflow/sdk/execution_time/supervisor.py\", line 193, in _subprocess_main","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:13.442109Z","level":"error","event":"    main()","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:13.445707Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/airflow/sdk/execution_time/task_runner.py\", line 1215, in main","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:13.457588Z","level":"error","event":"    state, msg, error = run(ti, context, log)","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:13.475498Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/airflow/sdk/execution_time/task_runner.py\", line 825, in run","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:13.493146Z","level":"error","event":"    result = _execute_task(context, ti, log)","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:14.304845Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/airflow/sdk/execution_time/task_runner.py\", line 1088, in _execute_task","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:14.322604Z","level":"error","event":"    result = ctx.run(execute, context=context)","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:14.330135Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/airflow/sdk/bases/operator.py\", line 408, in wrapper","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:14.346072Z","level":"error","event":"    return func(self, *args, **kwargs)","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:14.375803Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/airflow/sdk/bases/decorator.py\", line 251, in execute","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:14.393887Z","level":"error","event":"    return_value = super().execute(context)","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:14.411719Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/airflow/sdk/bases/operator.py\", line 408, in wrapper","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:14.460554Z","level":"error","event":"    return func(self, *args, **kwargs)","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:14.471619Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/airflow/providers/standard/operators/python.py\", line 212, in execute","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:14.502278Z","level":"error","event":"    return_value = self.execute_callable()","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:14.529385Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/airflow/providers/standard/operators/python.py\", line 235, in execute_callable","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:14.536336Z","level":"error","event":"    return runner.run(*self.op_args, **self.op_kwargs)","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:14.549903Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/airflow/sdk/execution_time/callback_runner.py\", line 81, in run","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:14.567175Z","level":"error","event":"    return func(*args, **kwargs)","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:14.644751Z","level":"error","event":"  File \"/opt/airflow/dags/bikeshare_etl_iyanuoluwa.py\", line 77, in transform_df","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:14.685423Z","level":"error","event":"    debugger_logger.error(\"Error in data transformation\", e)","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:14.703352Z","level":"error","event":"Message: 'Error in data transformation'","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-15T22:18:14.745489Z","level":"error","event":"Arguments: (FileNotFoundError(2, 'No such file or directory'),)","chan":"stderr","logger":"task"}

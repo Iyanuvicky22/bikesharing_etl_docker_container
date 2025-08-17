@@ -1,0 +1,15 @@
+{"timestamp":"2025-08-16T09:44:35.631995","level":"info","event":"DAG bundles loaded: dags-folder","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager"}
+{"timestamp":"2025-08-16T09:44:35.684851","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/bikeshare_etl_iyanuoluwa.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-08-16T09:45:21.186622","level":"error","event":"Process timed out, PID: 122","logger":"airflow.utils.timeout.TimeoutPosix"}
+{"timestamp":"2025-08-16T09:45:23.286322","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.decorators.python._PythonDecoratedOperator"}
+{"timestamp":"2025-08-16T09:45:49.421525Z","level":"error","event":"Exception ignored in: <function _collection_gced at 0x7f2d203544a0>","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-16T09:45:49.426707Z","level":"error","event":"Traceback (most recent call last):","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-16T09:45:49.428123Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/sqlalchemy/event/registry.py\", line 53, in _collection_gced","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-16T09:45:49.453499Z","level":"error","event":"    def _collection_gced(ref):","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-16T09:45:49.455469Z","level":"error","event":"","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-16T09:45:49.456250Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/airflow/utils/timeout.py\", line 69, in handle_timeout","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-16T09:45:49.456860Z","level":"error","event":"    raise AirflowTaskTimeout(self.error_message)","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-16T09:45:49.457418Z","level":"error","event":"airflow.exceptions.AirflowTaskTimeout: DagBag import timeout for /opt/airflow/dags/bikeshare_etl_iyanuoluwa.py after 30.0s.","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-16T09:45:49.457912Z","level":"error","event":"Please take a look at these docs to improve your DAG import time:","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-16T09:45:49.458512Z","level":"error","event":"* https://airflow.apache.org/docs/apache-airflow/3.0.0/best-practices.html#top-level-python-code","chan":"stderr","logger":"task"}
+{"timestamp":"2025-08-16T09:45:49.459068Z","level":"error","event":"* https://airflow.apache.org/docs/apache-airflow/3.0.0/best-practices.html#reducing-dag-complexity, PID: 122","chan":"stderr","logger":"task"}

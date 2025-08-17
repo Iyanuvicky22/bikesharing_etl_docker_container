@@ -1,0 +1,16 @@
+{"timestamp":"2025-08-17T15:47:04.160291","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/bikeshare_etl.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-08-17T15:53:47.142135","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/bikeshare_etl.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-08-17T15:54:17.911062","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/bikeshare_etl.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-08-17T15:56:25.808453","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/bikeshare_etl.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-08-17T15:57:27.214747","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/bikeshare_etl.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-08-17T15:58:02.471667","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/bikeshare_etl.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-08-17T15:58:33.180237","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/bikeshare_etl.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-08-17T15:59:39.374702","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/bikeshare_etl.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-08-17T16:01:15.890703","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/bikeshare_etl.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-08-17T16:01:46.482900","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/bikeshare_etl.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-08-17T16:02:22.334829","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/bikeshare_etl.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-08-17T16:03:24.225792","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/bikeshare_etl.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-08-17T16:04:00.149757","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/bikeshare_etl.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-08-17T16:06:34.970813","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/bikeshare_etl.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-08-17T16:08:12.770034","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/bikeshare_etl.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-08-17T16:14:29.888760","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/bikeshare_etl.py","logger":"airflow.models.dagbag.DagBag"}

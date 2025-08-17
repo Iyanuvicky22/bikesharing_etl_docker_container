@@ -3,3 +3,6 @@ dotenv
 requests
 pyarrow
 fastparquet
+plotly_express
+plotly
+sqlalchemy

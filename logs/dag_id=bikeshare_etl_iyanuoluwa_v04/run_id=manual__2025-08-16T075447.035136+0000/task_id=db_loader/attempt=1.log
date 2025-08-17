@@ -1,0 +1,5 @@
+{"timestamp":"2025-08-16T07:55:10.109059","level":"info","event":"DAG bundles loaded: dags-folder","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager"}
+{"timestamp":"2025-08-16T07:55:10.118681","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/bikeshare_etl_iyanuoluwa.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-08-16T07:55:10.281512Z","level":"info","event":"{{ task_instance.xcom_pull(task_ids='transform_df', dag_id='bikeshare_etl_iyanuoluwa_v04', key='return_value') }}","chan":"stdout","logger":"task"}
+{"timestamp":"2025-08-16T07:55:10.282438Z","level":"info","event":"{{ task_instance.xcom_pull(task_ids='clean_and_load_parquet', dag_id='bikeshare_etl_iyanuoluwa_v04', key='return_value') }}","chan":"stdout","logger":"task"}
+{"timestamp":"2025-08-16T07:55:10.319330","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.decorators.python._PythonDecoratedOperator"}
